@@ -1,4 +1,4 @@
-The hotspots are calculated at a 100m grid; the 90m height maps are scaled up to the WorldPop population grid. As part of the DECAT dissemination strategy for our CoVID data projects, we are aggregating the hotspot results to a 1 km grid created within urban footprints. These 1km data will then be released via a data API (link, TBD), to be consumed in a separate web platform (https://hnp-dashboard.netlify.app/brazil).
+The hotspots are calculated at a 100m grid; the 90m height maps are scaled up to the WorldPop population grid. As part of the DECAT dissemination strategy for our CoVID data projects, we are aggregating the hotspot results to a 1 km grid created within urban footprints. These 1km data will then be released via a data API (link, TBD), to be consumed in a separate web platform.
 
 ## Ho Chi Minh example
 ### Raw raster results from hotspot analysis
